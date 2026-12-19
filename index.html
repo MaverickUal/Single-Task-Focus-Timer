@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One thing</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <p id="date"></p>
+  <form id="ask">
+    <h1>What is the one thing that matters today?</h1>
+    <label class="lbl" for="task">Today's task</label>
+    <input id="task" maxlength="120" placeholder="Send the proposal" autocomplete="off" required aria-label="Today's one thing">
+    <button>Set it</button>
+  </form>
+  <section id="work" hidden>
+    <h1 id="title"></h1>
+    <p id="note"></p>
+    <div id="time">25:00</div>
+    <div class="bar"><i id="fill"></i></div>
+    <div class="row">
+      <button id="go">Start focus</button>
+      <button id="done" class="quiet">Mark done</button>
+      <button id="change" class="quiet">Change task</button>
+    </div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
